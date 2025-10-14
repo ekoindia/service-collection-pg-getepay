@@ -1,0 +1,21 @@
+# Ignore Maven build output
+/target/
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore IDE files
+*.iml
+.idea/
+.vscode/
+*.class
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.sample

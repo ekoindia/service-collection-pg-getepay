@@ -3,7 +3,6 @@
 ![Java](https://img.shields.io/badge/Java-17-blue.svg)  
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.7.18-green.svg)  
 ![Maven](https://img.shields.io/badge/Maven-3.6+-yellow.svg)  
-![License](https://img.shields.io/badge/License-Private-red.svg)
 
 A Spring Boot payment gateway service that creates payment links, processes refunds, logs API activity, and supports retry schedulers and webhooks.
 
